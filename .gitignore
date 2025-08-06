@@ -1,0 +1,51 @@
+# Ignore build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio files
+.vs/
+.vscode/
+
+# Build logs
+*.log
+
+# Auto-generated files
+Generated_Code/
+
+# Backup & temporary files
+*.bak
+*.tmp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Rider IDE files
+.idea/
+
+# SQLite database
+*.db
+
+# ASP.NET publish output
+publish/
+out/
+
+# Secrets and config overrides 
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Other common packages
+*.nupkg
+*.snupkg
+
+# Dotnet CLI
+*.pidb
+*.svclog
+*.psess

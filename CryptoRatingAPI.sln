@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CryptoRatingAPI", "CryptoRatingAPI\CryptoRatingAPI.csproj", "{3697E6C8-9A42-4B19-B334-C02EDF9A2F12}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3697E6C8-9A42-4B19-B334-C02EDF9A2F12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3697E6C8-9A42-4B19-B334-C02EDF9A2F12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3697E6C8-9A42-4B19-B334-C02EDF9A2F12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3697E6C8-9A42-4B19-B334-C02EDF9A2F12}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4E13D393-77B9-45F5-B417-F64A47141FF3}
+	EndGlobalSection
+EndGlobal

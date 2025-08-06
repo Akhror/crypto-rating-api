@@ -1,0 +1,6 @@
+@CryptoRatingAPI_HostAddress = http://localhost:5115
+
+GET {{CryptoRatingAPI_HostAddress}}/rating/
+Accept: application/json
+
+###
